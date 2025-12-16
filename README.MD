@@ -1,3 +1,6 @@
+SCREEN RECORDING: <video controls src="20251216-0654-13.9059033.mp4" title="Title"></video>
+
+
 OVERVIEW
 The app draws a cubic Bézier curve on an HTML5 canvas using four control points.
 The two endpoints stay fixed, while the two inner control points move with a simple spring–damping system that reacts to mouse movement.
